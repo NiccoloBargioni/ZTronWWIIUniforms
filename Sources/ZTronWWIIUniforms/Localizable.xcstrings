@@ -3741,34 +3741,6 @@
         }
       }
     },
-    "OUTFIT.DEATHRAVEN_HUNTER.LIVING_THE_DREAM.BRONZING.ProTip1" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aliquam luctus tempus ullamcorper. Nullam finibus velit malesuada commodo porta. Nullam sed pretium risus. In vitae mauris gravida, porta eros sit amet, sodales enim. Aenean non tellus venenatis, luctus quam vel, auctor eros. Nulla facilisi. Nunc ex nulla, iaculis vel euismod posuere, pellentesque vitae quam."
-          }
-        }
-      }
-    },
-    "OUTFIT.DEATHRAVEN_HUNTER.LIVING_THE_DREAM.BRONZING.ProTip1Tag" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Requirement 1"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Requisito 1"
-          }
-        }
-      }
-    },
     "OUTFIT.DEATHRAVEN_HUNTER.LIVING_THE_DREAM.BRONZING.Requirement1" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -3952,34 +3924,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Massima sicurezza"
-          }
-        }
-      }
-    },
-    "OUTFIT.DEATHRAVEN_HUNTER.LIVING_THE_DREAM.STAYING_SAFE.ProTip1" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Maecenas vitae lacus porta, luctus turpis eget, dictum magna. Mauris egestas aliquet tortor et aliquet. Nam finibus sollicitudin volutpat. Nullam et sollicitudin est, at sodales odio. Vestibulum tincidunt, risus id vehicula ullamcorper, tortor eros placerat magna, id mattis lectus velit ut nibh. Aliquam ornare a enim non pretium. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Aliquam eget ante vitae augue mattis tincidunt. Mauris id auctor arcu. Proin eu scelerisque magna. Sed quam neque, varius at consequat nec, accumsan nec ipsum. Pellentesque mollis rhoncus libero, congue commodo urna volutpat eget. Aenean non dictum nulla. Vivamus volutpat laoreet arcu, a ultrices ante."
-          }
-        }
-      }
-    },
-    "OUTFIT.DEATHRAVEN_HUNTER.LIVING_THE_DREAM.STAYING_SAFE.ProTip1Tag" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Requirement 1"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Requisito 1"
           }
         }
       }

@@ -16,12 +16,7 @@ internal func makeVivereIlSognoChallenges() -> [Challenge<String>] {
             ],
             donts: [],
             glitches: [],
-            proTips: [
-                Challenge<String>.TaggedString(
-                    "OUTFIT.DEATHRAVEN_HUNTER.LIVING_THE_DREAM.BRONZING.ProTip1".fromLocalized(),
-                    tag: "OUTFIT.DEATHRAVEN_HUNTER.LIVING_THE_DREAM.BRONZING.ProTip1Tag".fromLocalized()
-                ),
-            ]
+            proTips: []
         ),
         
         Challenge<String>(
@@ -36,12 +31,7 @@ internal func makeVivereIlSognoChallenges() -> [Challenge<String>] {
             ],
             donts: [],
             glitches: [],
-            proTips: [
-                Challenge<String>.TaggedString(
-                    "OUTFIT.DEATHRAVEN_HUNTER.LIVING_THE_DREAM.STAYING_SAFE.ProTip1".fromLocalized(),
-                    tag: "OUTFIT.DEATHRAVEN_HUNTER.LIVING_THE_DREAM.STAYING_SAFE.ProTip1Tag".fromLocalized()
-                ),
-            ]
+            proTips: []
         ),
         
         
