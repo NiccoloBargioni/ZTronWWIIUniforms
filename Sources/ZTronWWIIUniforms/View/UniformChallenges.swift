@@ -27,7 +27,7 @@ public struct UniformsChallenges: View {
     
     public var body: some View {
         GeometryReader { geo in
-            ScalingHeaderScrollView {
+            ScalingHeaderScrollView(minHeight: 0, maxHeight: 150) { _, _ in
                 ZStack {
                     VStack {
                         Image(self.quest.getImage(), bundle: .module)
@@ -106,7 +106,6 @@ public struct UniformsChallenges: View {
                 .frame(width: geo.size.width, height: geo.size.height)
             }
             .setHeaderSnapMode(.afterFinishAccelerating)
-            .height(min: 0, max: 150)
             .allowsHeaderCollapse()
             .headerSnappingPositions(snapPositions: [0, 1])
             .offset(y: 1)

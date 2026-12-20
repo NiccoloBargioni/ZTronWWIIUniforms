@@ -34,7 +34,7 @@ public struct ChallengeRequirementsPage: View {
             ZStack {
                 ForEach(Array(self.swipeManager.getChallengesStack()), id: \.id) { challengeBuffer in
                     if challengeBuffer.getPosition() > 0 || self.offset != 0 || self.swipeAngle != 0 {
-                        ScalingHeaderScrollView {
+                        ScalingHeaderScrollView(minHeight: 140, maxHeight: 140) { _, _ in
                             VStack {
                                 Image("Challenge Banner", bundle: .module)
                                     .resizable()
@@ -96,7 +96,6 @@ public struct ChallengeRequirementsPage: View {
                             .frame(minWidth: geo.size.width)
                         }
                         .setHeaderSnapMode(.afterFinishAccelerating)
-                        .height(min: 140, max: 140)
                         .allowsHeaderCollapse()
                         .headerSnappingPositions(snapPositions: [0, 1])
                         .offset(x: challengeBuffer.getPosition() == 0 ? 0.0 : self.offset, y: 1)
